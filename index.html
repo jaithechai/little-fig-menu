@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Little Fig Cafe menu (sample)</title>
+<style>
+:root{--ink:#22302a;--paper:#fff;--fig:#6d2e46;--muted:#5f6b63;--line:#e3dade}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+header{background:var(--fig);color:var(--paper);text-align:center;padding:34px 20px 26px}
+h1{font:400 40px/1.05 Georgia,serif}
+header p{opacity:.85;margin-top:8px;font-size:14px}
+nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:4px;padding:6px 8px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:12px 10px}
+main{max-width:520px;margin:0 auto;padding:0 20px}
+section{padding-top:30px;scroll-margin-top:52px}
+h2{font:italic 400 26px Georgia,serif;color:var(--fig);border-bottom:2px solid var(--fig);padding-bottom:4px}
+li{list-style:none;padding:14px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;font-weight:600}
+.row span:last-child{font-variant-numeric:tabular-nums}
+li p{color:var(--muted);font-size:14px;margin-top:2px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Little Fig Cafe</h1>
+  <p>Open daily, 7:00 AM to 3:00 PM</p>
+</header>
+<nav aria-label="Menu sections">
+  <a href="#coffee">Coffee</a><a href="#breakfast">Breakfast</a><a href="#lunch">Lunch</a><a href="#sweets">Sweets</a>
+</nav>
+<main>
+  <section id="coffee">
+    <h2>Coffee &amp; tea</h2>
+    <ul>
+      <li><div class="row"><span>Drip coffee</span><span>$3.00</span></div></li>
+      <li><div class="row"><span>Latte</span><span>$4.75</span></div><p>Whole, oat or almond milk</p></li>
+      <li><div class="row"><span>Honey cinnamon latte</span><span>$5.50</span></div><p>Hot or iced</p></li>
+      <li><div class="row"><span>Iced tea</span><span>$2.75</span></div></li>
+    </ul>
+  </section>
+  <section id="breakfast">
+    <h2>Breakfast</h2>
+    <ul>
+      <li><div class="row"><span>Egg &amp; cheese croissant</span><span>$6.50</span></div><p>Add bacon or sausage for $1.75</p></li>
+      <li><div class="row"><span>Breakfast tacos (2)</span><span>$6.00</span></div><p>Egg, potato, cheese, salsa</p></li>
+      <li><div class="row"><span>Yogurt bowl</span><span>$7.00</span></div><p>Granola, berries, honey</p></li>
+    </ul>
+  </section>
+  <section id="lunch">
+    <h2>Lunch</h2>
+    <ul>
+      <li><div class="row"><span>Turkey pesto sandwich</span><span>$10.50</span></div><p>Mozzarella, tomato, sourdough</p></li>
+      <li><div class="row"><span>Grilled cheese &amp; tomato soup</span><span>$9.50</span></div></li>
+      <li><div class="row"><span>Fig &amp; goat cheese salad</span><span>$11.00</span></div><p>Greens, candied pecans, balsamic</p></li>
+    </ul>
+  </section>
+  <section id="sweets">
+    <h2>Sweets</h2>
+    <ul>
+      <li><div class="row"><span>Chocolate chip cookie</span><span>$2.75</span></div></li>
+      <li><div class="row"><span>Cinnamon roll</span><span>$4.50</span></div></li>
+      <li><div class="row"><span>Fig bar</span><span>$3.25</span></div></li>
+    </ul>
+  </section>
+</main>
+<footer>Sample menu. Not a real business.</footer>
+</body>
+</html>
